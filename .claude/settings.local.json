@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/usr/bin/python3 -V)",
+      "Bash(/usr/bin/python3 -c \"import em; print\\('system em OK', em.__file__\\)\")",
+      "Bash(~/miniconda3/envs/ros/bin/python -c \"import em; print\\('conda em OK', em.__file__\\)\")",
+      "Bash(~/miniconda3/envs/ros/bin/python -m pip install \"empy==3.3.4\" lark)"
+    ]
+  }
+}
